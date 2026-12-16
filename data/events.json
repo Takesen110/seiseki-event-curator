@@ -24,7 +24,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -52,7 +52,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -82,7 +82,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -110,7 +110,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -138,7 +138,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -166,7 +166,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -222,7 +222,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -252,7 +252,7 @@
     "time_label": "2027年1月31日(日)\n開場：13時30分　開演：14時（閉演：15時30分）",
     "is_kitchen_car": false,
     "first_seen": "2026-11-11T01:11:14Z",
-    "last_seen": "2026-12-14T09:29:00Z",
+    "last_seen": "2026-12-16T09:27:58Z",
     "archived": false
   },
   {
@@ -309,7 +309,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -337,7 +337,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -400,7 +400,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-12-09T05:23:49Z",
     "last_seen": "2026-12-14T09:25:01Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-007263",
@@ -428,7 +428,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-11-30T02:37:22Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -462,7 +462,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-12-05T02:49:27Z",
     "last_seen": "2026-12-14T09:25:02Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-007448",
@@ -490,7 +490,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-12-12T10:58:58Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -519,7 +519,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-12-12T10:58:58Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -553,7 +553,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-11-18T02:47:49Z",
     "last_seen": "2026-12-14T09:25:09Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keiosc-000775",
@@ -641,7 +641,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-11-30T02:37:22Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -673,7 +673,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-12-05T02:53:16Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -702,7 +702,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-12-05T02:53:16Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -731,7 +731,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-12-07T02:25:57Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -760,7 +760,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-12-09T05:27:39Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -821,7 +821,7 @@
     "time_label": "2026年12月5日(土)",
     "is_kitchen_car": false,
     "first_seen": "2026-11-18T02:52:22Z",
-    "last_seen": "2026-12-14T09:29:50Z",
+    "last_seen": "2026-12-16T09:28:52Z",
     "archived": false
   },
   {
@@ -881,7 +881,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-11-21T02:05:48Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -910,7 +910,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-12-05T02:53:16Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -939,7 +939,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-12-07T02:26:12Z",
-    "last_seen": "2026-12-14T09:29:09Z",
+    "last_seen": "2026-12-16T09:28:08Z",
     "archived": false
   },
   {
@@ -970,7 +970,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-11-25T04:05:23Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -1002,7 +1002,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-11-28T03:10:34Z",
     "last_seen": "2026-12-14T09:25:04Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年12月1日（火）～12月21日（月）開催】中央商店会",
@@ -1030,7 +1030,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-11-28T03:10:35Z",
     "last_seen": "2026-12-14T09:25:05Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "sssc-204",
@@ -1057,7 +1057,7 @@
     "time_label": "2026年12月1日（火）〜12月21日（月）",
     "is_kitchen_car": false,
     "first_seen": "2026-11-28T03:14:37Z",
-    "last_seen": "2026-12-14T09:28:59Z",
+    "last_seen": "2026-12-16T09:27:57Z",
     "archived": false
   },
   {
@@ -1086,7 +1086,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-12-02T16:44:48Z",
-    "last_seen": "2026-12-14T09:29:27Z",
+    "last_seen": "2026-12-16T09:28:26Z",
     "archived": false
   },
   {
@@ -1205,13 +1205,13 @@
     ],
     "image_url": "https://tamapon.com/wp-content/uploads/2026/11/92232b21dbe1a049e1f137f073e437cf_page-0001-485x686.jpeg",
     "image_local": null,
-    "body": "多摩市役所の地下駐車場にて、JA東京みなみ多摩支店による「第2回 農業祭」が、2026年11月28日(土)に開催されます。\n\n昨年11月に初開催された農業祭が今年も登場！多摩市内の農家さんが育てた新鮮野菜の即売会や、地元飲食店によるお弁当マルシェなどが楽しめます。\n\n多摩市内のとれたて野菜が大集合！苗木の無料配布は計200名分に\n\n当日は、多摩市内の農家さんが大切に育てた野菜が大集合。\n\n多摩市内でどのような野菜が作られているのかを知ることができる展示会が開かれるほか、展示会に出品された野菜を含め、新鮮な地場野菜の即売会が開催されます。\n\nさらに、ブルーベリーの苗木ポットの無料配布は、昨年の先着100名から今年は先着150名に拡大。加えて、オリーブの苗木ポットも先着50名に無料で配布されます。\n\n午前10時から整理券が配布され、午前10時30分から苗木の引き渡しが行われます。\n\nなお、苗木の配布は1人につきどちらか1ポットまでです。会場の広さの関係から、整理券配布時間前の整列はご遠慮くださいとのことです。\n\n地元飲食店のお弁当やスイーツ、クラフトビールも\n\n今年も多摩市内の飲食店などが出張販売する「お弁当マルシェ」が開催されます。\n\n地元の旬野菜を使ったお弁当をはじめ、和菓子や蒸しパン、炭火焼きのスペアリブ、多摩市産の原料を使用したクラフトビールなど、さまざまなグルメが楽しめそうです。\n\n出店者と主な販売メニュー\n\nアンテナショップ PONTE（長野県特産品）\n\n青木農園 農家料理（多摩市の旬野菜にこだわる農家料理弁当）\n\n和菓子処 花鳥風月（もなか、どら焼き、豆大福、お団子、求肥きんつば、季節の和菓子など）\n\n私のむしパン工房（むしパン、粒あんやクリームチーズを使った蒸しパンなど）\n\nTAMA tumuji WERKS（クラフトビール）\n\n株式会社 水口（焼き鳥各種）\n\nサニーワークス（スペアリブ弁当、各種ドリンク）\n\n農協 女性部（けんちん汁、バザー）\n\nなお、野菜の即売やお弁当などの販売は、なくなり次第終了となります。\n\n地元で育った新鮮野菜や多摩市内のおいしいグルメに出会える農業祭。\n\n昨年は多摩市役所の芝生広場で開催されましたが、今年は地下駐車場での開催となります。今週末は、地元の農業の魅力に触れてみてはいかがでしょうか。\n\n第2回 農業祭\n\n開催日時：2026年11月28日(土)10:00〜13:30\n開催場所：多摩市役所 地下駐車場（東京都多摩市関戸6-12-1）\n入場無料・雨天決行\n※駐車場に限りがあるため、できるだけ公共交通機関をご利用ください。\n【多摩支店】11/28(土) 第２回農業祭を開催いたします | JA東京みなみ（公式サイト）\n\nあわせて読みたい\n\nGoogleで多摩ポンの記事を優先表示させる\n\nサイト内検索",
+    "body": "多摩市役所の地下駐車場にて、JA東京みなみ多摩支店による「第2回 農業祭」が、2026年11月28日(土)に開催されます。\n\n昨年11月に初開催された農業祭が今年も登場！多摩市内の農家さんが育てた新鮮野菜の即売会や、地元飲食店によるお弁当マルシェなどが楽しめます。\n\n多摩市内のとれたて野菜が大集合！苗木の無料配布は計200名分に\n\n当日は、多摩市内の農家さんが大切に育てた野菜が大集合。\n\n多摩市内でどのような野菜が作られているのかを知ることができる展示会が開かれるほか、展示会に出品された野菜を含め、新鮮な地場野菜の即売会が開催されます。\n\nさらに、ブルーベリーの苗木ポットの無料配布は、昨年の先着100名から今年は先着150名に拡大。加えて、オリーブの苗木ポットも先着50名に無料で配布されます。\n\n午前10時から整理券が配布され、午前10時30分から苗木の引き渡しが行われます。\n\nなお、苗木の配布は1人につきどちらか1ポットまでです。会場の広さの関係から、整理券配布時間前の整列はご遠慮くださいとのことです。\n\n地元飲食店のお弁当やスイーツ、クラフトビールも\n\n今年も多摩市内の飲食店などが出張販売する「お弁当マルシェ」が開催されます。\n\n地元の旬野菜を使ったお弁当をはじめ、和菓子や蒸しパン、炭火焼きのスペアリブ、多摩市産の原料を使用したクラフトビールなど、さまざまなグルメが楽しめそうです。\n\n出店者と主な販売メニュー\n\nアンテナショップ PONTE（長野県特産品）\n\n青木農園 農家料理（多摩市の旬野菜にこだわる農家料理弁当）\n\n和菓子処 花鳥風月（もなか、どら焼き、豆大福、お団子、求肥きんつば、季節の和菓子など）\n\n私のむしパン工房（むしパン、粒あんやクリームチーズを使った蒸しパンなど）\n\nTAMA tumuji WERKS（クラフトビール）\n\n株式会社 水口（焼き鳥各種）\n\nサニーワークス（スペアリブ弁当、各種ドリンク）\n\n農協 女性部（けんちん汁、バザー）\n\nなお、野菜の即売やお弁当などの販売は、なくなり次第終了となります。\n\n地元で育った新鮮野菜や多摩市内のおいしいグルメに出会える農業祭。\n\n昨年は多摩市役所の芝生広場で開催されましたが、今年は地下駐車場での開催となります。今週末は、地元の農業の魅力に触れてみてはいかがでしょうか。\n\n第2回 農業祭\n\n開催日時：2026年11月28日(土)10:00〜13:30\n開催場所：多摩市役所 地下駐車場（東京都多摩市関戸6-12-1）\n入場無料・雨天決行\n※駐車場に限りがあるため、できるだけ公共交通機関をご利用ください。\n【多摩支店】11/28(土) 第２回農業祭を開催いたします | JA東京みなみ（公式サイト）\n\nあわせて読みたい\n\nGoogleで多摩ポンの記事を優先表示させる",
     "venue": "多摩市役所 地下駐車場（東京都多摩市関戸6-12-1）",
     "organizer": "（多摩ポン記事）",
     "time_label": "2026年11月28日(土)10:00〜13:30",
     "is_kitchen_car": false,
     "first_seen": "2026-11-25T04:06:07Z",
-    "last_seen": "2026-12-14T09:29:46Z",
+    "last_seen": "2026-12-16T09:28:48Z",
     "archived": false
   },
   {
@@ -1329,7 +1329,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-11-25T04:05:37Z",
-    "last_seen": "2026-12-14T09:29:10Z",
+    "last_seen": "2026-12-16T09:28:09Z",
     "archived": false
   },
   {
@@ -1362,7 +1362,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-10-31T00:35:02Z",
     "last_seen": "2026-12-14T09:25:18Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-27th-tamanewwave-nominee",
@@ -1391,7 +1391,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-10-10T00:42:16Z",
-    "last_seen": "2026-12-14T09:30:24Z",
+    "last_seen": "2026-12-16T09:29:26Z",
     "archived": false
   },
   {
@@ -1454,7 +1454,7 @@
     "time_label": "2026年11月20日(金)〜23日(月・祝)",
     "is_kitchen_car": false,
     "first_seen": "2026-11-21T02:06:33Z",
-    "last_seen": "2026-12-14T09:29:49Z",
+    "last_seen": "2026-12-16T09:28:50Z",
     "archived": false
   },
   {
@@ -1483,7 +1483,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-11-28T03:10:37Z",
     "last_seen": "2026-12-14T09:25:07Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "sssc-196",
@@ -1510,7 +1510,7 @@
     "time_label": "2026年11月20日（金）〜12月20日（日）\n抽選会は12/19（土）・20（日）の２日間　11：00〜17：00",
     "is_kitchen_car": false,
     "first_seen": "2026-11-28T03:14:36Z",
-    "last_seen": "2026-12-14T09:28:57Z",
+    "last_seen": "2026-12-16T09:27:56Z",
     "archived": false
   },
   {
@@ -1542,7 +1542,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-11-18T02:47:51Z",
     "last_seen": "2026-12-14T09:25:11Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-006845",
@@ -1749,7 +1749,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-10-16T23:22:00Z",
     "last_seen": "2026-12-14T09:25:21Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年11月13日（金）開催】聖蹟桜ヶ丘駅前、足湯コ",
@@ -1777,7 +1777,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-11-14T01:20:49Z",
     "last_seen": "2026-12-14T09:25:12Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keiosc-000773",
@@ -1923,7 +1923,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-11-07T00:45:39Z",
     "last_seen": "2026-12-14T09:25:14Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年11月7日（土）・8日（日）開催】第6回せいせき",
@@ -1956,7 +1956,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-10-14T00:12:25Z",
     "last_seen": "2026-12-14T09:25:22Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-tanuki-studio-stand",
@@ -2107,7 +2107,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-11-04T01:12:19Z",
-    "last_seen": "2026-12-14T09:30:05Z",
+    "last_seen": "2026-12-16T09:29:00Z",
     "archived": false
   },
   {
@@ -2169,7 +2169,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-10-16T23:21:59Z",
     "last_seen": "2026-12-14T09:25:19Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2026年11月分",
@@ -2200,7 +2200,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-10-31T00:35:01Z",
     "last_seen": "2026-12-14T09:25:16Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-mos-crossgardentama-closeday",
@@ -2661,7 +2661,7 @@
     "time_label": "2026年10月17日(土)・18日(日)",
     "is_kitchen_car": false,
     "first_seen": "2026-10-10T00:42:14Z",
-    "last_seen": "2026-12-14T09:30:21Z",
+    "last_seen": "2026-12-16T09:29:24Z",
     "archived": false
   },
   {
@@ -2754,7 +2754,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-11-04T01:07:53Z",
     "last_seen": "2026-12-14T09:25:15Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-komajo-karadashiawasegohan",
@@ -2872,7 +2872,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-10-10T00:42:15Z",
-    "last_seen": "2026-12-14T09:30:22Z",
+    "last_seen": "2026-12-16T09:29:25Z",
     "archived": false
   },
   {
@@ -3108,7 +3108,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-09-11T23:06:44Z",
     "last_seen": "2026-12-14T09:25:25Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-seiseki-otofes2026",
@@ -3169,7 +3169,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-09-08T23:16:34Z",
     "last_seen": "2026-12-14T09:25:29Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年10月2日（金）～4（日）、9（金）～11（日）開催",
@@ -3200,7 +3200,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-09-11T23:06:45Z",
     "last_seen": "2026-12-14T09:25:26Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-aoba-greenwalktama-plan",
@@ -3261,7 +3261,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-09-27T23:42:51Z",
     "last_seen": "2026-12-14T09:25:23Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-007001",
@@ -3558,7 +3558,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-09-01T23:10:56Z",
     "last_seen": "2026-12-14T09:25:34Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-ochiai-natsumatsuri-bonodoritaikai2026",
@@ -3851,7 +3851,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -3879,7 +3879,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -3938,7 +3938,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -3966,7 +3966,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -3994,7 +3994,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -4023,7 +4023,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-09-04T22:54:44Z",
     "last_seen": "2026-12-14T09:25:32Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年9月12日（土）、13日（日）開催】小野神社　例",
@@ -4051,7 +4051,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-09-04T22:54:46Z",
     "last_seen": "2026-12-14T09:25:33Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年9月11日（金）開催】ｗｈａｔｓｊａｚｚ　",
@@ -4081,7 +4081,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-08-14T21:29:03Z",
     "last_seen": "2026-12-14T09:25:37Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-saizeriya-seiseki-reopen",
@@ -4171,7 +4171,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-08-11T21:54:06Z",
     "last_seen": "2026-12-14T09:25:30Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-verdy-pv-seisekikawamachi2026",
@@ -4289,7 +4289,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -4321,7 +4321,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-08-25T21:33:04Z",
     "last_seen": "2026-12-14T09:25:36Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keiosc-000746",
@@ -4409,7 +4409,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-07-28T22:09:21Z",
     "last_seen": "2026-12-14T09:25:40Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keiosc-000736",
@@ -4623,7 +4623,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-07-17T21:57:36Z",
     "last_seen": "2026-12-14T09:25:41Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-nightbeerpicnic",
@@ -4715,7 +4715,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-07-07T22:14:33Z",
     "last_seen": "2026-12-14T09:25:43Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keiosc-000718",
@@ -5190,7 +5190,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-07-28T22:09:19Z",
     "last_seen": "2026-12-14T09:25:39Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "sqsc-%e3%82%a8%e3%83%88%e3%83%af%e3%83%bc%e3%83%ab%e5%a4%8f%e3%81%ae%e3%83%90%e3%82%b6%e3%83%bc%e3%83%ab-4",
@@ -5692,7 +5692,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-07-03T22:09:07Z",
     "last_seen": "2026-12-14T09:25:44Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-006579",
@@ -5812,7 +5812,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-06-28T22:05:06Z",
     "last_seen": "2026-12-14T09:25:48Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-seiseki-asagaoichi2026",
@@ -5931,7 +5931,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-06-28T22:05:05Z",
     "last_seen": "2026-12-14T09:25:47Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-006396",
@@ -6052,7 +6052,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-07-03T22:09:09Z",
     "last_seen": "2026-12-14T09:25:46Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "sqsc-%e3%80%906%e6%9c%88%e9%99%90%e5%ae%9a%e3%80%91%e5%91%a8%e5%b9%b4%e8%a8%98%e5%bf%b5%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3%e5%bb%b6%e9%95%b7%e6%b1%ba%e5%ae%9a%ef%bc%81",
@@ -6167,7 +6167,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-22T22:12:11Z",
     "last_seen": "2026-12-14T09:25:53Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-006372",
@@ -6518,7 +6518,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-06-12T22:28:18Z",
     "last_seen": "2026-12-14T09:25:50Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年6月12日（金）開催】ｗｈａｔｓｊａｚｚ　",
@@ -6546,7 +6546,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-22T22:12:12Z",
     "last_seen": "2026-12-14T09:25:54Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-006429",
@@ -6781,7 +6781,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-15T22:03:08Z",
     "last_seen": "2026-12-14T09:25:55Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keiosc-000716",
@@ -6898,7 +6898,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-29T22:39:36Z",
     "last_seen": "2026-12-14T09:25:51Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keiosc-000712",
@@ -7048,7 +7048,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-08T22:02:30Z",
     "last_seen": "2026-12-14T09:25:58Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-006393",
@@ -7315,7 +7315,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-10T21:54:06Z",
     "last_seen": "2026-12-14T09:25:57Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-kura-tamant-renewal",
@@ -7409,7 +7409,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:11Z",
     "last_seen": "2026-12-14T09:26:01Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-006328",
@@ -7743,7 +7743,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:12Z",
     "last_seen": "2026-12-14T09:26:02Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-006358",
@@ -7862,7 +7862,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-05T22:04:53Z",
     "last_seen": "2026-12-14T09:26:00Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-006121",
@@ -8071,7 +8071,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:14Z",
     "last_seen": "2026-12-14T09:26:04Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-anoeki_keionovel",
@@ -8133,7 +8133,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:16Z",
     "last_seen": "2026-12-14T09:26:07Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-chofu-seiseki-beermatsuri2026",
@@ -8226,7 +8226,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:19Z",
     "last_seen": "2026-12-14T09:26:09Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-seiseki-merrygoround2026",
@@ -8287,7 +8287,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -8321,7 +8321,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:17Z",
     "last_seen": "2026-12-14T09:26:08Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-seiseki-sakuramatsuri2026",
@@ -8384,7 +8384,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:21Z",
     "last_seen": "2026-12-14T09:26:12Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "sssc-200",
@@ -8411,7 +8411,7 @@
     "time_label": "2026年4月4日(土) 13:30&#12316;16:00 (開場13時)\n参加費：1,000円 (資料代) 要申込\n定員：先着200名 (未成年者無料)",
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:55Z",
-    "last_seen": "2026-12-14T09:29:02Z",
+    "last_seen": "2026-12-16T09:28:01Z",
     "archived": false
   },
   {
@@ -8439,7 +8439,7 @@
     "time_label": "2026年4月4日（土）13時30分〜16時（開場13時）",
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:57Z",
-    "last_seen": "2026-12-14T09:29:04Z",
+    "last_seen": "2026-12-16T09:28:03Z",
     "archived": false
   },
   {
@@ -8500,7 +8500,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:56:15Z",
     "last_seen": "2026-12-14T09:26:05Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keiosc-000698",
@@ -8591,7 +8591,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:20Z",
     "last_seen": "2026-12-14T09:26:11Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "tamapon-beerpicnic",
@@ -8655,7 +8655,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:22Z",
     "last_seen": "2026-12-14T09:26:13Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年3月15日（日）開催】ｇａｃｈａ　ｇａｃｈａ",
@@ -8687,7 +8687,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:29Z",
     "last_seen": "2026-12-14T09:26:20Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2026年3月分",
@@ -8718,7 +8718,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:56:24Z",
     "last_seen": "2026-12-14T09:26:15Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "sssc-198",
@@ -8748,7 +8748,7 @@
     "time_label": "2026年2月22日（日）\n開場　12：30　開演　13：00　終演予定15：30\n定員：２００名（先着順）　無料",
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:56Z",
-    "last_seen": "2026-12-14T09:29:03Z",
+    "last_seen": "2026-12-16T09:28:02Z",
     "archived": false
   },
   {
@@ -8781,7 +8781,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:25Z",
     "last_seen": "2026-12-14T09:26:16Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年2月15日（日）開催】第21回せいせきハートフル",
@@ -8811,7 +8811,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:34Z",
     "last_seen": "2026-12-14T09:26:26Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "sssc-180",
@@ -8899,7 +8899,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:30Z",
     "last_seen": "2026-12-14T09:26:22Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年2月12日（木）～3月29日（日）開催】「アイドル",
@@ -8930,7 +8930,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:26Z",
     "last_seen": "2026-12-14T09:26:18Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "kumano-setsubun-2026",
@@ -8957,7 +8957,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -8989,7 +8989,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:56:27Z",
     "last_seen": "2026-12-14T09:26:19Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2026年1月31日（土）・2月1日（日）開催】「ラスカル",
@@ -9020,7 +9020,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:32Z",
     "last_seen": "2026-12-14T09:26:25Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "seitokyo-008",
@@ -9075,7 +9075,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -9103,7 +9103,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -9135,7 +9135,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:56:31Z",
     "last_seen": "2026-12-14T09:26:23Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年12月18日（木）開催】カワマチbase～アウトドア",
@@ -9167,7 +9167,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:36Z",
     "last_seen": "2026-12-14T09:26:29Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年12月14日（日）開催】第2回あおぞらドックマッ",
@@ -9199,7 +9199,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:42Z",
     "last_seen": "2026-12-14T09:26:36Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年12月7日（日）開催】クリスマスマーケット",
@@ -9233,7 +9233,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:40Z",
     "last_seen": "2026-12-14T09:26:33Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年12月1日（月）～12月22日（月）開催】中央商店会",
@@ -9261,7 +9261,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:37Z",
     "last_seen": "2026-12-14T09:26:30Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2025年12月分",
@@ -9292,7 +9292,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:56:41Z",
     "last_seen": "2026-12-14T09:26:34Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "sssc-195",
@@ -9348,7 +9348,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:38Z",
     "last_seen": "2026-12-14T09:26:32Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年11月22日（土）開催】聖蹟桜ヶ丘エリマネクリ",
@@ -9380,7 +9380,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:46Z",
     "last_seen": "2026-12-14T09:26:40Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年11月20日（木）開催】カワマチbase～アウトドア",
@@ -9412,7 +9412,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:43Z",
     "last_seen": "2026-12-14T09:26:37Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年11月13日（木）開催】あおぞらドックマッサー",
@@ -9444,7 +9444,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:48Z",
     "last_seen": "2026-12-14T09:26:43Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年11月8日（土）・9日（日）開催】第４回せいせ",
@@ -9476,7 +9476,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:50Z",
     "last_seen": "2026-12-14T09:26:44Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年11月3日（月・祝）開催】あつまれ！セイセキzine",
@@ -9511,7 +9511,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:51Z",
     "last_seen": "2026-12-14T09:26:46Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年11月2日（日）開催】せいせきｈotほっと-フェス",
@@ -9543,7 +9543,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:47Z",
     "last_seen": "2026-12-14T09:26:41Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2025年11月分",
@@ -9574,7 +9574,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:56:45Z",
     "last_seen": "2026-12-14T09:26:39Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年10月25日（土）開催】-barefoot-expo-2025-−歩くフェス！−",
@@ -9605,7 +9605,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:55Z",
     "last_seen": "2026-12-14T09:26:50Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年10月17日～19日開催】beer-picnic（ビアピクニック）オ",
@@ -9638,7 +9638,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:52Z",
     "last_seen": "2026-12-14T09:26:47Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年10月5日（日）開催】ｇａｃｈａ　ｇａｃｈａ",
@@ -9671,7 +9671,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:00Z",
     "last_seen": "2026-12-14T09:26:56Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年10月4日（土）・5日（日）開催】　　　　せい",
@@ -9703,7 +9703,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:58Z",
     "last_seen": "2026-12-14T09:26:54Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年10月2日（木）～5日（日）開催】せいせき秋の",
@@ -9735,7 +9735,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:57Z",
     "last_seen": "2026-12-14T09:26:53Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2025年10月分",
@@ -9766,7 +9766,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:56:53Z",
     "last_seen": "2026-12-14T09:26:49Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "seitokyo-004",
@@ -9822,7 +9822,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -9850,7 +9850,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -9880,7 +9880,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -9908,7 +9908,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -9936,7 +9936,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -9968,7 +9968,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:57:01Z",
     "last_seen": "2026-12-14T09:26:57Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年8月3日（日）開催】おむすびズムマルシェ",
@@ -10000,7 +10000,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:03Z",
     "last_seen": "2026-12-14T09:27:00Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年8月2日（土）～11日（月・祝）開催】せいせき",
@@ -10029,7 +10029,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:02Z",
     "last_seen": "2026-12-14T09:26:58Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年8月2日（土）・3日（日）開催】一ノ宮自治会",
@@ -10060,7 +10060,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:07Z",
     "last_seen": "2026-12-14T09:27:04Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年7月26日（土）開催】とびだせ！セイセキzine-vol-2　",
@@ -10090,7 +10090,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:08Z",
     "last_seen": "2026-12-14T09:27:06Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年7月５日（土）・6日（日）開催】せいせき朝",
@@ -10118,7 +10118,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:10Z",
     "last_seen": "2026-12-14T09:27:07Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "2077-2",
@@ -10147,7 +10147,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:06Z",
     "last_seen": "2026-12-14T09:27:03Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2025年7月分",
@@ -10178,7 +10178,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:57:11Z",
     "last_seen": "2026-12-14T09:27:08Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "seitokyo-001",
@@ -10241,7 +10241,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:15Z",
     "last_seen": "2026-12-14T09:27:13Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "2025年6月14日（土）開催のオープンデイは降雨のため15",
@@ -10270,7 +10270,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:12Z",
     "last_seen": "2026-12-14T09:27:10Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年6月14日（土）開催】omusubism-live（おむすびズムライ",
@@ -10300,7 +10300,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:13Z",
     "last_seen": "2026-12-14T09:27:11Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年6月14日（土）・15日（日）開催】第３回せいせ",
@@ -10332,7 +10332,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:16Z",
     "last_seen": "2026-12-14T09:27:14Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2025年６月分",
@@ -10363,7 +10363,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:57:17Z",
     "last_seen": "2026-12-14T09:27:15Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年5月24日（土）開催】ｇａｃｈａ　ｇａｃｈａ",
@@ -10395,7 +10395,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:22Z",
     "last_seen": "2026-12-14T09:27:21Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年5月18日（日）開催】ギターdeミニフェス",
@@ -10427,7 +10427,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:21Z",
     "last_seen": "2026-12-14T09:27:20Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年5月15日（木）開催】カワマチbase（アウトドアオ",
@@ -10459,7 +10459,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:18Z",
     "last_seen": "2026-12-14T09:27:17Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年5月11日（日）開催】kaofes2025-kaoマンマ・ミーア",
@@ -10491,7 +10491,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:20Z",
     "last_seen": "2026-12-14T09:27:18Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年5月3日（土・祝）開催】ｇａｃｈａ　ｇａｃ",
@@ -10523,7 +10523,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:25Z",
     "last_seen": "2026-12-14T09:27:24Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2025年５月分",
@@ -10554,7 +10554,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:57:23Z",
     "last_seen": "2026-12-14T09:27:22Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年4月13日（日）開催】第3回せいせきさくらがお",
@@ -10585,7 +10585,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:26Z",
     "last_seen": "2026-12-14T09:27:25Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年4月11日（金）〜20日（日）開催】そよぐ陶陶市",
@@ -10615,7 +10615,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:27Z",
     "last_seen": "2026-12-14T09:27:26Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "ono-spring-2025",
@@ -10642,7 +10642,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -10675,7 +10675,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:31Z",
     "last_seen": "2026-12-14T09:27:31Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2025年4月分",
@@ -10706,7 +10706,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:57:28Z",
     "last_seen": "2026-12-14T09:27:28Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年3月29日（土）・30日（日）開催】beer-picnic（ビアピク",
@@ -10738,7 +10738,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:32Z",
     "last_seen": "2026-12-14T09:27:32Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年3月23日（日）開催】種子島ばぁばの芋びより",
@@ -10769,7 +10769,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:30Z",
     "last_seen": "2026-12-14T09:27:29Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年3月17日（月）～4月4日（金）開催】聖蹟桜ヶ丘",
@@ -10803,7 +10803,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:33Z",
     "last_seen": "2026-12-14T09:27:33Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年3月9日（日）開催】とびだせセイセキzine！vol-1「365",
@@ -10831,7 +10831,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:39Z",
     "last_seen": "2026-12-14T09:27:40Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年3月2日（日）開催】アイスランド講演会",
@@ -10859,7 +10859,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:38Z",
     "last_seen": "2026-12-14T09:27:39Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2025年3月分",
@@ -10890,7 +10890,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:57:36Z",
     "last_seen": "2026-12-14T09:27:36Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年2月15日（土）開催】ドーナツ屋の読書会",
@@ -10920,7 +10920,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:41Z",
     "last_seen": "2026-12-14T09:27:42Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年2月15日（土）開催】第一回聖蹟桜ヶ丘エリア",
@@ -10949,7 +10949,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:47Z",
     "last_seen": "2026-12-14T09:27:49Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年2月11日（火・祝）開催】聖蹟桜ヶ丘エリマネ",
@@ -10981,7 +10981,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:44Z",
     "last_seen": "2026-12-14T09:27:46Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年2月9日（日）開催】芋煮会",
@@ -11012,7 +11012,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:42Z",
     "last_seen": "2026-12-14T09:27:43Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "kumano-setsubun-2025",
@@ -11039,7 +11039,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -11071,7 +11071,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:57:43Z",
     "last_seen": "2026-12-14T09:27:45Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年2月1日（土）・2日（日）開催】「ラスカル子",
@@ -11103,7 +11103,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:48Z",
     "last_seen": "2026-12-14T09:27:50Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年1月13日（月・祝）開催】第２弾　種子島ばあ",
@@ -11134,7 +11134,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:46Z",
     "last_seen": "2026-12-14T09:27:47Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "ono-hatsumode-2025",
@@ -11161,7 +11161,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -11189,7 +11189,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:36:28Z",
-    "last_seen": "2026-12-14T09:30:27Z",
+    "last_seen": "2026-12-16T09:29:28Z",
     "archived": false
   },
   {
@@ -11221,7 +11221,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:57:49Z",
     "last_seen": "2026-12-14T09:27:52Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2024年12月15日（日）開催】種子島ばあばの原体験",
@@ -11252,7 +11252,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:51Z",
     "last_seen": "2026-12-14T09:27:53Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2024年12月7日（土）開催】カフェとスイーツのつど",
@@ -11283,7 +11283,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:52Z",
     "last_seen": "2026-12-14T09:27:54Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2024年12月分",
@@ -11314,7 +11314,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:57:53Z",
     "last_seen": "2026-12-14T09:27:56Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2024年12月1日（日）・14日（土）・21日（土）開催】わ",
@@ -11344,7 +11344,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:56Z",
     "last_seen": "2026-12-14T09:27:59Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2024年11月30日（土）開催】せいせきカワマチ・デジ",
@@ -11375,7 +11375,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:54Z",
     "last_seen": "2026-12-14T09:27:57Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2024年11月分",
@@ -11406,7 +11406,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:57:58Z",
     "last_seen": "2026-12-14T09:28:01Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【10月19日（土）・20日（日）開催】第2回せいせきカ",
@@ -11437,7 +11437,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:04Z",
     "last_seen": "2026-12-14T09:28:08Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2024年10月12日（土）～11月24日（日）開催】聖蹟桜ヶ",
@@ -11467,7 +11467,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:59Z",
     "last_seen": "2026-12-14T09:28:03Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【10月5日（土）・6日（日）開催】せいせき音フェ",
@@ -11498,7 +11498,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:06Z",
     "last_seen": "2026-12-14T09:28:10Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【10月3日（木）～6日（日）開催】せいせき秋のビ",
@@ -11530,7 +11530,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:01Z",
     "last_seen": "2026-12-14T09:28:04Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2024年10月分",
@@ -11561,7 +11561,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:58:02Z",
     "last_seen": "2026-12-14T09:28:06Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【9月28日（土）開催】せいせきカワマチ　アニマ",
@@ -11592,7 +11592,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:03Z",
     "last_seen": "2026-12-14T09:28:07Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2024年9月分",
@@ -11623,7 +11623,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:58:07Z",
     "last_seen": "2026-12-14T09:28:11Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "「多文化共生ワークショップ　やさしい日本語を",
@@ -11651,7 +11651,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:09Z",
     "last_seen": "2026-12-14T09:28:14Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【会場マップ公開】8月30日（金）・31日（土）開催",
@@ -11683,7 +11683,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:08Z",
     "last_seen": "2026-12-14T09:28:13Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【詳細解禁】8月30日（金）・31日（土）開催「手紙",
@@ -11719,7 +11719,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:11Z",
     "last_seen": "2026-12-14T09:28:15Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【8月30日（金）・31日（土）開催】夏祭り「手紙社",
@@ -11753,7 +11753,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:12Z",
     "last_seen": "2026-12-14T09:28:17Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【8月24日（土）開催】多摩聖蹟ロゲイニング",
@@ -11784,7 +11784,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:13Z",
     "last_seen": "2026-12-14T09:28:18Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2024年8月分",
@@ -11815,7 +11815,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:58:14Z",
     "last_seen": "2026-12-14T09:28:19Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【7月6日（土）・7日（日）開催】２０２４せいせ",
@@ -11845,7 +11845,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:16Z",
     "last_seen": "2026-12-14T09:28:21Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2024年７月分",
@@ -11876,7 +11876,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:58:17Z",
     "last_seen": "2026-12-14T09:28:22Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【6月21日（金）・23日（日）開催】せいせきカワマ",
@@ -11907,7 +11907,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:18Z",
     "last_seen": "2026-12-14T09:28:24Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2024年6月分",
@@ -11938,7 +11938,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:58:19Z",
     "last_seen": "2026-12-14T09:28:25Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【6月1日（土）2日（日）開催】せいせきカワマチ",
@@ -11969,7 +11969,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:21Z",
     "last_seen": "2026-12-14T09:28:26Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【5月5日（日・祝）開催】tama河原フェス2024",
@@ -12002,7 +12002,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:23Z",
     "last_seen": "2026-12-14T09:28:29Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【キッチンカーカレンダー】2024年5月分",
@@ -12033,7 +12033,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:58:22Z",
     "last_seen": "2026-12-14T09:28:28Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【4月7日（日】はちみつレコードが出店",
@@ -12064,7 +12064,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:26Z",
     "last_seen": "2026-12-14T09:28:32Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【4月7日（日）開催】第43回せいせき桜まつり",
@@ -12096,7 +12096,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:27Z",
     "last_seen": "2026-12-14T09:28:33Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【イベントカレンダー】2024年4月分",
@@ -12127,7 +12127,7 @@
     "is_kitchen_car": true,
     "first_seen": "2026-05-03T09:58:24Z",
     "last_seen": "2026-12-14T09:28:31Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2024年2月9日・23日開催】「やってみたい」をカタチ",
@@ -12155,7 +12155,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:33Z",
     "last_seen": "2026-12-14T09:28:40Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2024年2月3日・4日開催】「ラスカル子ども映画祭」",
@@ -12186,7 +12186,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:36Z",
     "last_seen": "2026-12-14T09:28:43Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "altra（アルトラ）ロードシューズ試し履き会-　ケガ",
@@ -12215,7 +12215,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:39Z",
     "last_seen": "2026-12-14T09:28:47Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【12月9日（土）開催】　　　　　　　　　　　　",
@@ -12246,7 +12246,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:37Z",
     "last_seen": "2026-12-14T09:28:44Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "sqsc-%e9%a7%90%e8%bb%8a%e5%a0%b4",
@@ -12274,7 +12274,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:59:23Z",
-    "last_seen": "2026-12-14T09:29:20Z",
+    "last_seen": "2026-12-16T09:28:19Z",
     "archived": false
   },
   {
@@ -12329,7 +12329,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-09-08T23:16:32Z",
     "last_seen": "2026-12-14T09:25:28Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keionet-005904",
@@ -12389,7 +12389,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:35Z",
     "last_seen": "2026-12-14T09:26:28Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【クラウドファンディング-10月末まで】河川敷の",
@@ -12422,7 +12422,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:56:56Z",
     "last_seen": "2026-12-14T09:26:51Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年9月19（金）～21（日）】beer-picnic-＠せいせきカワマ",
@@ -12456,7 +12456,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:05Z",
     "last_seen": "2026-12-14T09:27:01Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年3月15日（土）開催】「芝生をはだしで歩いて",
@@ -12488,7 +12488,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:35Z",
     "last_seen": "2026-12-14T09:27:35Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2025年2月22日（土）開催】忍者の日イベント",
@@ -12520,7 +12520,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:37Z",
     "last_seen": "2026-12-14T09:27:38Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【11-9土開催】「第３回-学生による多摩エリアのま",
@@ -12550,7 +12550,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:57:57Z",
     "last_seen": "2026-12-14T09:28:00Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【3月24日（日）開催】マルシェイベント「せいせ",
@@ -12582,7 +12582,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:28Z",
     "last_seen": "2026-12-14T09:28:35Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【イベントカレンダー】2024年3月分",
@@ -12611,7 +12611,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:29Z",
     "last_seen": "2026-12-14T09:28:36Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【2024年2月23日（祝・金）】みんなの「好き」から生",
@@ -12639,7 +12639,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:31Z",
     "last_seen": "2026-12-14T09:28:38Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【イベントカレンダー】2024年2月分",
@@ -12668,7 +12668,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:32Z",
     "last_seen": "2026-12-14T09:28:39Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "【イベントカレンダー】2024年1月分",
@@ -12697,7 +12697,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:34Z",
     "last_seen": "2026-12-14T09:28:42Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "イベントカレンダー（2023年11月分）",
@@ -12726,7 +12726,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:38Z",
     "last_seen": "2026-12-14T09:28:46Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "「せいせきカワマチ誕生記念イベント　みんなで",
@@ -12758,7 +12758,7 @@
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:41Z",
     "last_seen": "2026-12-14T09:28:49Z",
-    "archived": false
+    "archived": true
   },
   {
     "id": "keiosc-000687",
@@ -12844,7 +12844,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -12873,7 +12873,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -12902,7 +12902,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -12931,7 +12931,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -12989,7 +12989,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -13018,7 +13018,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -13047,7 +13047,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -13105,7 +13105,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -13134,7 +13134,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -13163,7 +13163,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -13192,7 +13192,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:52Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -13227,7 +13227,7 @@
     "time_label": "４月5日（日）　10：00〜17：00（雨天一部決行）\nスタンプラリー　ゴール＆抽選：12:30〜16:00（観蔵院境内にて）\nスタンプラリーシートの配布（カワマチ）は10：00〜14：00",
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:58:54Z",
-    "last_seen": "2026-12-14T09:29:01Z",
+    "last_seen": "2026-12-16T09:27:59Z",
     "archived": false
   },
   {
@@ -13452,7 +13452,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:59:17Z",
-    "last_seen": "2026-12-14T09:29:14Z",
+    "last_seen": "2026-12-16T09:28:13Z",
     "archived": false
   },
   {
@@ -13481,7 +13481,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:59:18Z",
-    "last_seen": "2026-12-14T09:29:15Z",
+    "last_seen": "2026-12-16T09:28:14Z",
     "archived": false
   },
   {
@@ -13510,7 +13510,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:59:19Z",
-    "last_seen": "2026-12-14T09:29:16Z",
+    "last_seen": "2026-12-16T09:28:16Z",
     "archived": false
   },
   {
@@ -13541,7 +13541,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:59:20Z",
-    "last_seen": "2026-12-14T09:29:18Z",
+    "last_seen": "2026-12-16T09:28:17Z",
     "archived": false
   },
   {
@@ -13570,7 +13570,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:59:21Z",
-    "last_seen": "2026-12-14T09:29:19Z",
+    "last_seen": "2026-12-16T09:28:18Z",
     "archived": false
   },
   {
@@ -13599,7 +13599,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:59:24Z",
-    "last_seen": "2026-12-14T09:29:21Z",
+    "last_seen": "2026-12-16T09:28:21Z",
     "archived": false
   },
   {
@@ -13628,7 +13628,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:59:25Z",
-    "last_seen": "2026-12-14T09:29:22Z",
+    "last_seen": "2026-12-16T09:28:22Z",
     "archived": false
   },
   {
@@ -13657,7 +13657,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-03T09:59:26Z",
-    "last_seen": "2026-12-14T09:29:24Z",
+    "last_seen": "2026-12-16T09:28:23Z",
     "archived": false
   },
   {
@@ -13830,7 +13830,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-15T22:06:11Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -14032,7 +14032,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-05-31T22:07:13Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -14331,7 +14331,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-07-21T22:10:40Z",
-    "last_seen": "2026-12-14T09:29:13Z",
+    "last_seen": "2026-12-16T09:28:12Z",
     "archived": false
   },
   {
@@ -14766,7 +14766,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-10-20T23:45:42Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -14915,7 +14915,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-11-09T00:44:12Z",
-    "last_seen": "2026-12-14T09:29:29Z",
+    "last_seen": "2026-12-16T09:28:29Z",
     "archived": false
   },
   {
@@ -14973,7 +14973,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-11-14T01:24:41Z",
-    "last_seen": "2026-12-14T09:28:55Z",
+    "last_seen": "2026-12-16T09:27:53Z",
     "archived": false
   },
   {
@@ -15002,7 +15002,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-11-14T01:25:00Z",
-    "last_seen": "2026-12-14T09:29:11Z",
+    "last_seen": "2026-12-16T09:28:11Z",
     "archived": false
   },
   {
@@ -15064,7 +15064,7 @@
     "time_label": null,
     "is_kitchen_car": false,
     "first_seen": "2026-11-25T04:05:55Z",
-    "last_seen": "2026-12-14T09:29:28Z",
+    "last_seen": "2026-12-16T09:28:28Z",
     "archived": false
   },
   {
@@ -15096,6 +15096,6 @@
     "is_kitchen_car": false,
     "first_seen": "2026-11-28T03:10:38Z",
     "last_seen": "2026-12-14T09:25:08Z",
-    "archived": false
+    "archived": true
   }
 ]
